@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+project1_rag_assistant/data/uploaded/
+project1_rag_assistant/data/chunks.json
+project1_rag_assistant/vector_db/
+project1_rag_assistant/outputs/
+dist/
